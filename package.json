@@ -1,6 +1,6 @@
 {
-  "engines": {
-    "nodes": "11.9.0" 
+   "engines": {
+    "node": "24.16.0"
   },
   "name": "majorproject",
   "version": "1.0.0",
